@@ -1,0 +1,25 @@
+*{
+  margin : 0;
+  padding : 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+.card{
+  background-color:brown;
+  color: rgb(239, 233, 239);
+  margin: 30px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.nav{
+  background-color: rgb(10, 33, 74);
+  color: white;
+  padding: 20px;
+}
